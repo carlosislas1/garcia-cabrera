@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Marco Antonio García Cabrera | Obras en venta</title>
+  <meta name="description" content="Obras originales en venta de Marco Antonio García Cabrera. Pinturas desde 30x30 hasta 180x150. Envíos a todo México. Compra directa por WhatsApp." />
+  <meta name="theme-color" content="#111827" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Marco Antonio García Cabrera | Obras en venta" />
+  <meta property="og:description" content="Catálogo de obras originales. Compra directa por WhatsApp." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{
+      --bg:#0b1020;
+      --panel:#0f172a;
+      --panel2:#111c36;
+      --text:#e5e7eb;
+      --muted:#a1a1aa;
+      --brand:#22c55e;
+      --line:rgba(255,255,255,.10);
+      --shadow: 0 20px 60px rgba(0,0,0,.45);
+      --radius: 18px;
+      --max: 1120px;
+      --chip:#182447;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background: radial-gradient(1200px 800px at 20% -10%, rgba(34,197,94,.18), transparent 60%),
+                  radial-gradient(1000px 700px at 90% 10%, rgba(59,130,246,.14), transparent 60%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.45;
+    }
+    a{color:inherit}
+    .container{max-width:var(--max); margin:0 auto; padding:28px 18px 70px;}
+    header{
+      position:sticky; top:0; z-index:10;
+      backdrop-filter: blur(10px);
+      background: linear-gradient(to bottom, rgba(11,16,32,.92), rgba(11,16,32,.62));
+      border-bottom:1px solid var(--line);
+    }
+    .nav{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:14px 18px;
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+    }
+    .brand{
+      display:flex; flex-direction:column; gap:2px;
+    }
+    .brand b{font-size:15px; letter-spacing:.2px}
+    .brand span{font-size:12px; color:var(--muted)}
+    .navlinks{display:flex; gap:14px; align-items:center; flex-wrap:wrap; justify-content:flex-end}
+    .navlinks a{
+      font-size:13px; color:var(--muted); text-decoration:none;
+      padding:8px 10px; border-radius:999px; border:1px solid transparent;
+    }
+    .navlinks a:hover{border-color:var(--line); color:var(--text)}
+    .cta{
+      background:linear-gradient(135deg, rgba(34,197,94,1), rgba(16,185,129,1));
+      color:#06210f !important;
+      border:0 !important;
+      font-weight:700;
+    }
+
+    .hero{
+      padding:26px 0 18px;
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    .card{
+      background: linear-gradient(180deg, rgba(17,28,54,.88), rgba(15,23,42,.88));
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .hero .card{padding:18px}
+    h1{
+      margin:0 0 10px;
+      font-size:32px;
+      line-height:1.12;
+      letter-spacing:-.6px;
+    }
+    .subtitle{color:var(--muted); font-size:14px; margin:0 0 14px}
+    .hero .bullets{
+      display:flex; gap:10px; flex-wrap:wrap; margin-top:10px
+    }
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      font-size:12px; color:#d1fae5;
+      background: rgba(34,197,94,.14);
+      border:1px solid rgba(34,197,94,.25);
+      padding:8px 10px; border-radius:999px;
+    }
+    .mini{
+      display:flex; flex-direction:column; gap:10px
+    }
+    .mini img{
+      width:100%; height:210px; object-fit:cover;
+      border-radius:14px;
+      border:1px solid var(--line);
+      background:#0a0f1f;
+    }
+    .mini .small{
+      color:var(--muted); font-size:13px;
+    }
+
+    .section-title{
+      margin:26px 0 12px;
+      display:flex; align-items:flex-end; justify-content:space-between; gap:12px;
+    }
+    .section-title h2{margin:0; font-size:18px; letter-spacing:-.2px}
+    .section-title p{margin:0; color:var(--muted); font-size:13px}
+
+    .filters{
+      display:flex; gap:10px; flex-wrap:wrap; align-items:center;
+      padding:12px;
+    }
+    .filters .group{
+      display:flex; gap:8px; align-items:center; flex-wrap:wrap;
+      background: rgba(255,255,255,.03);
+      border:1px solid var(--line);
+      padding:10px; border-radius:14px;
+    }
+    label{font-size:12px; color:var(--muted)}
+    select, input[type="search"], input[type="number"]{
+      background: rgba(0,0,0,.25);
+      border:1px solid var(--line);
+      color:var(--text);
+      border-radius:12px;
+      padding:9px 10px;
+      outline:none;
+      font-size:13px;
+    }
+    input[type="search"]{min-width:220px}
+    .btn{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      color:var(--text);
+      padding:9px 12px;
+      border-radius:12px;
+      font-size:13px;
+      cursor:pointer;
+    }
+    .btn:hover{background: rgba(255,255,255,.07)}
+    .btn-primary{
+      border:0;
+      background: linear-gradient(135deg, rgba(34,197,94,1), rgba(16,185,129,1));
+      color:#06210f;
+      font-weight:800;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+      padding:12px;
+    }
+    .art{
+      overflow:hidden;
+      border-radius:16px;
+      border:1px solid var(--line);
+      background: rgba(0,0,0,.18);
+      display:flex; flex-direction:column;
+      cursor:pointer;
+      transition: transform .12s ease;
+    }
+    .art:hover{transform: translateY(-2px)}
+    .art img{
+      width:100%; height:220px; object-fit:cover; background:#0a0f1f;
+      border-bottom:1px solid var(--line);
+    }
+    .art .meta{
+      padding:12px;
+      display:flex; flex-direction:column; gap:6px;
+    }
+    .art .meta b{font-size:14px}
+    .row{
+      display:flex; justify-content:space-between; align-items:center; gap:10px;
+      color:var(--muted); font-size:12px;
+    }
+    .chips{display:flex; gap:6px; flex-wrap:wrap}
+    .chip{
+      font-size:11px;
+      padding:6px 8px;
+      background: rgba(24,36,71,.85);
+      border:1px solid var(--line);
+      border-radius:999px;
+      color:#cbd5e1;
+    }
+    .price{
+      color:#d1fae5;
+      font-weight:800;
+      letter-spacing:.2px;
+    }
+    .badge{
+      font-size:11px;
+      padding:5px 8px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      color: var(--muted);
+    }
+    .badge.available{color:#bbf7d0; border-color: rgba(34,197,94,.35); background: rgba(34,197,94,.12)}
+    .badge.sold{color:#fecaca; border-color: rgba(239,68,68,.35); background: rgba(239,68,68,.10)}
+
+    .two-col{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+    }
+    .pad{padding:16px}
+    .muted{color:var(--muted)}
+    .list{margin:10px 0 0; padding-left:18px; color:var(--muted); font-size:13px}
+    .list li{margin:6px 0}
+
+    /* Modal */
+    dialog{
+      width:min(980px, 94vw);
+      border:1px solid var(--line);
+      border-radius: 18px;
+      background: linear-gradient(180deg, rgba(17,28,54,.96), rgba(15,23,42,.96));
+      box-shadow: var(--shadow);
+      color:var(--text);
+      padding:0;
+    }
+    dialog::backdrop{background: rgba(0,0,0,.65)}
+    .modal{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:0;
+    }
+    .modal img{width:100%; height:520px; object-fit:cover; background:#0a0f1f; border-right:1px solid var(--line); border-top-left-radius:18px; border-bottom-left-radius:18px}
+    .modal .info{padding:16px}
+    .modal h3{margin:0 0 6px; font-size:18px}
+    .modal .close{
+      float:right;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      color:var(--text);
+      border-radius:12px;
+      padding:8px 10px;
+      cursor:pointer;
+    }
+    .kv{margin-top:10px; display:grid; grid-template-columns: 1fr 1fr; gap:10px}
+    .kv .k{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      border-radius:14px;
+      padding:10px;
+    }
+    .k small{display:block; color:var(--muted); font-size:11px}
+    .k b{display:block; margin-top:4px; font-size:13px}
+    .actions{display:flex; gap:10px; margin-top:12px; flex-wrap:wrap}
+    .note{margin-top:10px; color:var(--muted); font-size:12px}
+    .footer{
+      margin-top:26px;
+      padding-top:16px;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+      font-size:12px;
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+
+    /* WhatsApp floating */
+    .wa{
+      position:fixed;
+      right:16px;
+      bottom:16px;
+      z-index:20;
+      display:flex;
+      align-items:center;
+      gap:10px;
+      padding:12px 14px;
+      border-radius:999px;
+      background: linear-gradient(135deg, rgba(34,197,94,1), rgba(16,185,129,1));
+      color:#05210f;
+      text-decoration:none;
+      font-weight:900;
+      box-shadow: 0 18px 50px rgba(34,197,94,.25);
+    }
+    .wa span{font-size:13px}
+    .wa svg{width:18px; height:18px}
+
+    @media (max-width: 980px){
+      .hero{grid-template-columns: 1fr; }
+      .grid{grid-template-columns: repeat(2, 1fr);}
+      dialog .modal{grid-template-columns: 1fr;}
+      dialog .modal img{height:360px; border-right:0; border-bottom:1px solid var(--line); border-radius:18px 18px 0 0}
+    }
+    @media (max-width: 560px){
+      .grid{grid-template-columns: 1fr;}
+      input[type="search"]{min-width: 140px}
+      .two-col{grid-template-columns: 1fr;}
+    }
+  </style>
+</head>
+
+<body>
+<header>
+  <div class="nav">
+    <div class="brand">
+      <b>Marco Antonio García Cabrera</b>
+      <span>Obras originales en venta · 30×30 a 180×150</span>
+    </div>
+    <nav class="navlinks">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#artista">Artista</a>
+      <a href="#comprar">Cómo comprar</a>
+      <a class="cta" href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div class="card">
+      <h1>Obras disponibles de Marco Antonio García Cabrera</h1>
+      <p class="subtitle">
+        Compra directa con ficha técnica por obra. Entrega y envío a todo México (y opciones internacionales bajo cotización).
+      </p>
+      <div class="bullets">
+        <div class="pill">✔ Originales</div>
+        <div class="pill">✔ Certificado / firma (si aplica)</div>
+        <div class="pill">✔ Pago: transferencia / efectivo (a acordar)</div>
+        <div class="pill">✔ Apartado disponible</div>
+      </div>
+      <p class="subtitle" style="margin-top:14px">
+        Tip: haz clic en cualquier obra para ver detalles y mandar mensaje por WhatsApp con el texto listo.
+      </p>
+    </div>
+
+    <div class="card mini">
+      <!-- Cambia esta imagen por una representativa -->
+      <img src="assets/artista/perfil.jpg" alt="Marco Antonio García Cabrera - Perfil" onerror="this.style.display='none'">
+      <div class="small">
+        <b>Contacto rápido</b><br/>
+        WhatsApp: <span id="waLabel" class="muted"></span><br/>
+        Ciudad: CDMX (editable)
+      </div>
+    </div>
+  </section>
+
+  <section id="catalogo" class="card">
+    <div class="section-title pad" style="padding-bottom:0">
+      <div>
+        <h2>Catálogo</h2>
+        <p>Filtra por tamaño, disponibilidad y precio. Usa búsqueda por título.</p>
+      </div>
+      <div class="muted" id="countLabel"></div>
+    </div>
+
+    <div class="filters">
+      <div class="group">
+        <label for="q">Buscar</label>
+        <input id="q" type="search" placeholder="Ej. 'Serie', 'Azul', 'Abstracción'..." />
+      </div>
+
+      <div class="group">
+        <label for="availability">Estado</label>
+        <select id="availability">
+          <option value="all">Todos</option>
+          <option value="available">Disponibles</option>
+          <option value="sold">Vendidas</option>
+        </select>
+
+        <label for="size">Tamaño</label>
+        <select id="size">
+          <option value="all">Todos</option>
+          <option value="small">Pequeño (≤60cm lado mayor)</option>
+          <option value="medium">Mediano (61–120cm)</option>
+          <option value="large">Grande (≥121cm)</option>
+        </select>
+      </div>
+
+      <div class="group">
+        <label for="minPrice">Precio min</label>
+        <input id="minPrice" type="number" min="0" step="500" placeholder="0" />
+        <label for="maxPrice">max</label>
+        <input id="maxPrice" type="number" min="0" step="500" placeholder="Sin límite" />
+      </div>
+
+      <button class="btn" id="clearBtn">Limpiar</button>
+    </div>
+
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="artista" class="two-col" style="margin-top:14px">
+    <div class="card pad">
+      <h2 style="margin:0 0 8px">Sobre el artista</h2>
+      <p class="muted" style="margin:0">
+        <!-- EDITA ESTE TEXTO -->
+        Marco Antonio García Cabrera es un artista visual cuya obra explora (aquí pones 4–6 líneas: temas, técnica, trayectoria, exposiciones).
+        Puedes incluir: formación, exposiciones, premios, colecciones, statement.
+      </p>
+      <ul class="list">
+        <li><b>Técnica:</b> (óleo / acrílico / mixta)</li>
+        <li><b>Soporte:</b> (lienzo / madera / papel)</li>
+        <li><b>Certificado:</b> (sí/no) · <b>Firma:</b> (sí/no)</li>
+      </ul>
+    </div>
+
+    <div class="card pad">
+      <h2 style="margin:0 0 8px">Políticas (editables)</h2>
+      <ul class="list">
+        <li><b>Apartado:</b> 10–20% por X días (defínelo).</li>
+        <li><b>Envíos:</b> CDMX entrega personal; otros estados por paquetería asegurada.</li>
+        <li><b>Embalaje:</b> protección + caja; costo incluido o por separado (defínelo).</li>
+        <li><b>Devoluciones:</b> (si aplica / no aplica) por ser obra original.</li>
+      </ul>
+      <p class="muted" style="margin-top:10px; font-size:12px">
+        Nota: Si quieres aceptar tarjeta, puedes usar Mercado Pago / Stripe (requiere integración). Por ahora esto funciona como “catálogo + contacto”.
+      </p>
+    </div>
+  </section>
+
+  <section id="comprar" class="card pad" style="margin-top:14px">
+    <h2 style="margin:0 0 8px">Cómo comprar</h2>
+    <ol class="list">
+      <li>Elige una obra en el catálogo y abre su ficha.</li>
+      <li>Da clic en <b>“Preguntar por WhatsApp”</b> (mensaje prellenado con título, medidas y precio).</li>
+      <li>Confirmamos disponibilidad, envío y forma de pago.</li>
+      <li>Se agenda entrega o se envía con guía (si aplica, con seguro).</li>
+    </ol>
+  </section>
+
+  <section id="contacto" class="card pad" style="margin-top:14px">
+    <h2 style="margin:0 0 8px">Contacto</h2>
+    <p class="muted" style="margin:0 0 10px">
+      Para cotizaciones, apartados o envío internacional, escribe por WhatsApp.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" id="waGeneral" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn" id="mailLink" href="#">Correo</a>
+      <button class="btn" id="copyLink">Copiar enlace del sitio</button>
+    </div>
+    <p class="note" id="contactNote"></p>
+
+    <div class="footer">
+      <div>© <span id="year"></span> Marco Antonio García Cabrera</div>
+      <div class="muted">Hecho para catálogo/venta directa</div>
+    </div>
+  </section>
+</main>
+
+<a class="wa" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M27.6 15.4c0 6.7-5.5 12.2-12.2 12.2-2.1 0-4.1-.5-5.9-1.5L4 27.6l1.6-5.2c-1-1.8-1.5-3.8-1.5-5.9C4.1 8.8 9.6 3.3 16.3 3.3c6.8 0 11.3 5.4 11.3 12.1Z" fill="rgba(0,0,0,.15)"/>
+    <path d="M16 4.8c-6 0-10.9 4.9-10.9 10.9 0 2 .5 3.9 1.6 5.6l-1 3.3 3.4-.9c1.6 1 3.5 1.5 5.6 1.5 6 0 10.9-4.9 10.9-10.9C26.9 9.7 22 4.8 16 4.8Z" fill="#05210f"/>
+  </svg>
+  <span>WhatsApp</span>
+</a>
+
+<dialog id="dlg">
+  <div class="modal">
+    <img id="dlgImg" alt="Obra" />
+    <div class="info">
+      <button class="close" id="dlgClose">Cerrar</button>
+      <h3 id="dlgTitle"></h3>
+      <div class="muted" id="dlgSub"></div>
+
+      <div class="kv">
+        <div class="k"><small>Medidas</small><b id="dlgSize"></b></div>
+        <div class="k"><small>Técnica</small><b id="dlgTech"></b></div>
+        <div class="k"><small>Soporte</small><b id="dlgSupport"></b></div>
+        <div class="k"><small>Año</small><b id="dlgYear"></b></div>
+        <div class="k"><small>Estado</small><b id="dlgStatus"></b></div>
+        <div class="k"><small>Precio</small><b id="dlgPrice"></b></div>
+      </div>
+
+      <div class="actions">
+        <a class="btn btn-primary" id="dlgWA" href="#" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+        <button class="btn" id="dlgCopy">Copiar datos</button>
+      </div>
+
+      <div class="note" id="dlgNote"></div>
+    </div>
+  </div>
+</dialog>
+
+<script>
+  /***************
+   * CONFIG
+   ***************/
+  const CONFIG = {
+    whatsappNumber: "52XXXXXXXXXX", // <-- CAMBIA: Ej. "525512345678"
+    city: "CDMX",
+    email: "contacto@tudominio.com", // <-- CAMBIA
+    currency: "MXN",
+    shippingNote: "Envíos a todo México (paquetería asegurada bajo cotización).",
+  };
+
+  /***************
+   * DATA (EDITA AQUÍ TUS OBRAS)
+   * image: ruta relativa a /assets/obras/
+   ***************/
+  const ARTWORKS = [
+    {
+      id: "MAGC-001",
+      title: "Obra 1 (título real)",
+      year: 2024,
+      widthCm: 30,
+      heightCm: 30,
+      technique: "Acrílico",
+      support: "Lienzo",
+      price: 4500,
+      status: "available", // available | sold
+      tags: ["Abstracción", "Serie X"],
+      image: "assets/obras/obra1.jpg",
+      note: "Si hay historia/serie, pon 1–2 líneas aquí."
+    },
+    {
+      id: "MAGC-002",
+      title: "Obra 2",
+      year: 2023,
+      widthCm: 120,
+      heightCm: 90,
+      technique: "Mixta",
+      support: "Madera",
+      price: 28000,
+      status: "available",
+      tags: ["Figura", "Azules"],
+      image: "assets/obras/obra2.jpg",
+      note: ""
+    },
+    {
+      id: "MAGC-003",
+      title: "Obra 3",
+      year: 2022,
+      widthCm: 180,
+      heightCm: 150,
+      technique: "Óleo",
+      support: "Lienzo",
+      price: 98000,
+      status: "sold",
+      tags: ["Gran formato"],
+      image: "assets/obras/obra3.jpg",
+      note: "Vendida (solo para portafolio)."
+    }
+  ];
+
+  /***************
+   * Helpers
+   ***************/
+  const $ = (sel) => document.querySelector(sel);
+  const fmtMoney = (n) => {
+    if (n == null || Number.isNaN(n)) return "—";
+    return new Intl.NumberFormat("es-MX", { style:"currency", currency: CONFIG.currency }).format(n);
+  };
+  const maxSide = (a) => Math.max(a.widthCm, a.heightCm);
+  const sizeBucket = (a) => {
+    const m = maxSide(a);
+    if (m <= 60) return "small";
+    if (m <= 120) return "medium";
+    return "large";
+  };
+  const statusLabel = (s) => s === "available" ? "Disponible" : "Vendida";
+  const waLink = (text) => {
+    const msg = encodeURIComponent(text);
+    return `https://wa.me/${CONFIG.whatsappNumber}?text=${msg}`;
+  };
+
+  function cardTemplate(a){
+    const badgeClass = a.status === "available" ? "badge available" : "badge sold";
+    const dims = `${a.widthCm}×${a.heightCm} cm`;
+    const price = a.status === "available" ? fmtMoney(a.price) : "—";
+    const chips = [
+      `<span class="chip">${dims}</span>`,
+      `<span class="chip">${a.technique}</span>`,
+      ...((a.tags||[]).slice(0,3).map(t => `<span class="chip">${t}</span>`))
+    ].join("");
+
+    return `
+      <div class="art" data-id="${a.id}" role="button" tabindex="0" aria-label="Abrir ${a.title}">
+        <img src="${a.image}" alt="${a.title}" loading="lazy" onerror="this.style.opacity=.25; this.alt='(Imagen no encontrada)';">
+        <div class="meta">
+          <div class="row">
+            <b>${a.title}</b>
+            <span class="${badgeClass}">${statusLabel(a.status)}</span>
+          </div>
+          <div class="row">
+            <span>${a.year || "—"} · ${a.support}</span>
+            <span class="price">${price}</span>
+          </div>
+          <div class="chips">${chips}</div>
+        </div>
+      </div>
+    `;
+  }
+
+  function applyFilters(){
+    const q = ($("#q").value || "").trim().toLowerCase();
+    const availability = $("#availability").value;
+    const size = $("#size").value;
+    const minPrice = Number($("#minPrice").value || 0);
+    const maxPrice = Number($("#maxPrice").value || 0);
+
+    let filtered = ARTWORKS.filter(a => {
+      const haystack = `${a.title} ${(a.tags||[]).join(" ")} ${a.technique} ${a.support}`.toLowerCase();
+      if (q && !haystack.includes(q)) return false;
+
+      if (availability !== "all" && a.status !== availability) return false;
+
+      if (size !== "all" && sizeBucket(a) !== size) return false;
+
+      if (a.status === "available") {
+        if (minPrice && a.price < minPrice) return false;
+        if (maxPrice && a.price > maxPrice) return false;
+      } else {
+        // vendidas: ignora precio en el filtro para no ocultarlas por accidente (puedes cambiarlo)
+      }
+
+      return true;
+    });
+
+    render(filtered);
+  }
+
+  function render(list){
+    $("#grid").innerHTML = list.map(cardTemplate).join("");
+    $("#countLabel").textContent = `${list.length} de ${ARTWORKS.length} obras`;
+
+    // Handlers
+    $("#grid").querySelectorAll(".art").forEach(el => {
+      el.addEventListener("click", () => openModal(el.dataset.id));
+      el.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") openModal(el.dataset.id);
+      });
+    });
+  }
+
+  function openModal(id){
+    const a = ARTWORKS.find(x => x.id === id);
+    if (!a) return;
+
+    $("#dlgImg").src = a.image;
+    $("#dlgImg").alt = a.title;
+    $("#dlgTitle").textContent = a.title;
+    $("#dlgSub").textContent = `${a.id} · ${a.year || "—"} · ${a.support}`;
+
+    $("#dlgSize").textContent = `${a.widthCm}×${a.heightCm} cm`;
+    $("#dlgTech").textContent = a.technique || "—";
+    $("#dlgSupport").textContent = a.support || "—";
+    $("#dlgYear").textContent = a.year || "—";
+    $("#dlgStatus").textContent = statusLabel(a.status);
+
+    $("#dlgPrice").textContent = a.status === "available" ? fmtMoney(a.price) : "—";
+
+    const msg = [
+      `Hola. Me interesa la obra: "${a.title}" (${a.widthCm}×${a.heightCm} cm).`,
+      `ID: ${a.id}.`,
+      a.status === "available" ? `Precio: ${fmtMoney(a.price)}.` : `¿Me puedes compartir obras similares disponibles?`,
+      `¿Sigue disponible y cuál sería el costo de envío a mi ciudad?`
+    ].join("\n");
+
+    $("#dlgWA").href = waLink(msg);
+
+    const copyText = [
+      `Obra: ${a.title}`,
+      `ID: ${a.id}`,
+      `Año: ${a.year || "—"}`,
+      `Medidas: ${a.widthCm}×${a.heightCm} cm`,
+      `Técnica: ${a.technique || "—"}`,
+      `Soporte: ${a.support || "—"}`,
+      `Estado: ${statusLabel(a.status)}`,
+      `Precio: ${a.status === "available" ? fmtMoney(a.price) : "—"}`,
+      a.tags?.length ? `Etiquetas: ${a.tags.join(", ")}` : "",
+    ].filter(Boolean).join("\n");
+
+    $("#dlgNote").textContent = a.note ? `${a.note} · ${CONFIG.shippingNote}` : CONFIG.shippingNote;
+
+    $("#dlgCopy").onclick = async () => {
+      try{
+        await navigator.clipboard.writeText(copyText);
+        $("#dlgNote").textContent = "Copiado al portapapeles. " + (a.note ? a.note + " · " : "") + CONFIG.shippingNote;
+      }catch{
+        $("#dlgNote").textContent = "No pude copiar automáticamente. Puedes seleccionar y copiar manualmente.";
+      }
+    };
+
+    $("#dlg").showModal();
+  }
+
+  function init(){
+    $("#year").textContent = new Date().getFullYear();
+
+    $("#waLabel").textContent = `+${CONFIG.whatsappNumber}`;
+    $("#waGeneral").href = waLink("Hola. Quiero información sobre obras disponibles de Marco Antonio García Cabrera.");
+    $("#waFloat").href = $("#waGeneral").href;
+
+    $("#mailLink").href = `mailto:${CONFIG.email}?subject=${encodeURIComponent("Información sobre obras en venta")}`;
+    $("#contactNote").textContent = `WhatsApp: +${CONFIG.whatsappNumber} · Correo: ${CONFIG.email} · ${CONFIG.city}`;
+
+    ["q","availability","size","minPrice","maxPrice"].forEach(id => {
+      $("#"+id).addEventListener("input", applyFilters);
+      $("#"+id).addEventListener("change", applyFilters);
+    });
+
+    $("#clearBtn").addEventListener("click", () => {
+      $("#q").value = "";
+      $("#availability").value = "all";
+      $("#size").value = "all";
+      $("#minPrice").value = "";
+      $("#maxPrice").value = "";
+      applyFilters();
+    });
+
+    $("#copyLink").addEventListener("click", async () => {
+      try{
+        await navigator.clipboard.writeText(location.href);
+        $("#contactNote").textContent = "Enlace copiado. " + `WhatsApp: +${CONFIG.whatsappNumber} · ${CONFIG.email}`;
+      }catch{
+        $("#contactNote").textContent = "No pude copiar el enlace automáticamente. Copia la URL desde la barra del navegador.";
+      }
+    });
+
+    $("#dlgClose").addEventListener("click", () => $("#dlg").close());
+    $("#dlg").addEventListener("click", (e) => {
+      const rect = $("#dlg").getBoundingClientRect();
+      const inDialog = (rect.top <= e.clientY && e.clientY <= rect.bottom && rect.left <= e.clientX && e.clientX <= rect.right);
+      if (!inDialog) $("#dlg").close();
+    });
+
+    render(ARTWORKS);
+    applyFilters();
+  }
+
+  init();
+</script>
+
+<!-- (Opcional) JSON-LD básico -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Person",
+  "name":"Marco Antonio García Cabrera",
+  "jobTitle":"Artista visual",
+  "url":""
+}
+</script>
+
+</body>
+</html>
